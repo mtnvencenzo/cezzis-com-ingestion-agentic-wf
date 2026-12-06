@@ -18,6 +18,7 @@ data:
   OTEL_ENABLE_TRACING: "true"
   OTEL_ENABLE_LOGGING: "true"
   # oauth settings
+  OAUTH_PROVIDER: "auth0"
   OAUTH_DOMAIN: "login.cezzis.com"
   OAUTH_CLIENT_ID: "akyprIvjnc1g1KHkCeHzzuvuYmf8cz88"
   OAUTH_AUDIENCE: "https://cezzis-aisearch-api"
