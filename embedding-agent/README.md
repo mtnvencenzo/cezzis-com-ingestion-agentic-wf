@@ -55,12 +55,13 @@ Core settings:
 - `AISEARCH_API_BASE_URL`
 - `AISEARCH_API_TIMEOUT_SECONDS`
 - `AISEARCH_API_KEY`
+- `OAUTH_PROVIDER` (`auth0`, the default, or `zitadel`)
 - `OAUTH_DOMAIN`
 - `OAUTH_CLIENT_ID`
-- `OAUTH_AUDIENCE`
-- `OAUTH_WRITE_EMBEDDINGS_SCOPE`
+- `OAUTH_AUDIENCE` (the API identifier for Auth0, the id of the AI Search project for Zitadel)
+- `OAUTH_WRITE_EMBEDDINGS_SCOPE` (Auth0 only; leave it empty for Zitadel, where the service account's `write:embeddings` role on the AI Search project grants the access)
 
-The checked-in local config points the agent at the Cezzis AI Search service and uses `write:embeddings` as the configured OAuth scope.
+The checked-in local config points the agent at the Cezzis AI Search service and uses `write:embeddings` as the configured OAuth scope (Auth0).
 
 ## Getting Started
 

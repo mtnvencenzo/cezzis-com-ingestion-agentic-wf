@@ -42,6 +42,7 @@ class AppModule(Module):
             client_secret=oauth_options.client_secret,
             audience=oauth_options.audience,
             scope=oauth_options.scope,
+            provider=oauth_options.provider,
         )
 
         binder.bind(Mediator, Mediator(handler_class_manager=mediator_manager), scope=singleton)

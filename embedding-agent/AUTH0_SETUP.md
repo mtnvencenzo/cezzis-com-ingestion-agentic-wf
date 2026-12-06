@@ -1,5 +1,7 @@
 # Auth0 OAuth Configuration for Embedding Agent
 
+> This guide is for `OAUTH_PROVIDER=auth0`. For Zitadel, create the service account and give it the `write:embeddings` role on the AI Search project as described in the `cezzis-com-cocktails-auth` console setup guide, then set `OAUTH_PROVIDER=zitadel`, `OAUTH_DOMAIN=auth.cezzis.com`, `OAUTH_AUDIENCE=<AI Search project id>`, the service account's client id and secret, and leave `OAUTH_WRITE_EMBEDDINGS_SCOPE` empty.
+
 ## Overview
 
 The embedding agent now uses OAuth 2.0 authentication via Auth0 Machine-to-Machine (M2M) application to securely call the AISearch API with Bearer tokens.
