@@ -18,10 +18,16 @@ data:
   OTEL_ENABLE_TRACING: "true"
   OTEL_ENABLE_LOGGING: "true"
   # oauth settings
-  OAUTH_PROVIDER: "auth0"
-  OAUTH_DOMAIN: "login.cezzis.com"
-  OAUTH_CLIENT_ID: "akyprIvjnc1g1KHkCeHzzuvuYmf8cz88"
-  OAUTH_AUDIENCE: "https://cezzis-aisearch-api"
+  # Zitadel (local). The audience is the aisearch API's project id; the client id is the embedding-agent service account
+  OAUTH_PROVIDER: "zitadel"
+  OAUTH_DOMAIN: "http://cezzis-login.127.0.0.1.sslip.io"
+  OAUTH_CLIENT_ID: "embedding-agent"
+  OAUTH_AUDIENCE: "402844694964404354"
+  # Auth0 (previous values)
+  # OAUTH_PROVIDER: "auth0"
+  # OAUTH_DOMAIN: "login.cezzis.com"
+  # OAUTH_CLIENT_ID: "akyprIvjnc1g1KHkCeHzzuvuYmf8cz88"
+  # OAUTH_AUDIENCE: "https://cezzis-aisearch-api"
   OAUTH_WRITE_EMBEDDINGS_SCOPE: "write:embeddings"
   # kafka settings
   KAFKA_BOOTSTRAP_SERVERS: "kafka-broker-1.kafka-platform.svc.cluster.local:19092,kafka-broker-2.kafka-platform.svc.cluster.local:19093,kafka-broker-3.kafka-platform.svc.cluster.local:19095"
